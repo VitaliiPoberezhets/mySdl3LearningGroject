@@ -1,0 +1,15 @@
+.vscode/
+
+lib/
+
+build/
+Build/
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.map
+*.ilk
+*.suo
